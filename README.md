@@ -1,7 +1,7 @@
 # Trustless Delegation System for Autonomous AI Agents
 ## Delegated Capability Tokens (DCT)
 
-> **Status:** Implementation complete — ready for deployment to Base Sepolia testnet.
+
 
 ---
 
@@ -433,7 +433,3 @@ commit_proof_hash(proof, agent_address, registry_contract, web3, private_key) ->
 | Python crypto | biscuit-python + cryptography | Off-chain token operations |
 
 ---
-
-## License
-
-MIT — see individual files for headers.
