@@ -1,0 +1,55 @@
+{
+  "_format": "hh3-artifact-1",
+  "contractName": "IDelegationManager",
+  "sourceName": "contracts/EnforcementLayer.sol",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "bytes",
+          "name": "delegation",
+          "type": "bytes"
+        },
+        {
+          "components": [
+            {
+              "internalType": "address",
+              "name": "target",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "value",
+              "type": "uint256"
+            },
+            {
+              "internalType": "bytes",
+              "name": "data",
+              "type": "bytes"
+            }
+          ],
+          "internalType": "struct Action",
+          "name": "action",
+          "type": "tuple"
+        }
+      ],
+      "name": "redeemDelegation",
+      "outputs": [
+        {
+          "internalType": "bytes",
+          "name": "",
+          "type": "bytes"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x",
+  "deployedBytecode": "0x",
+  "linkReferences": {},
+  "deployedLinkReferences": {},
+  "immutableReferences": {},
+  "inputSourceName": "project/contracts/EnforcementLayer.sol",
+  "buildInfoId": "solc-0_8_24-8315ed07fb77fc35c7656225494da7a9e4c49e8b"
+}
